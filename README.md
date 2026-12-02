@@ -8,7 +8,7 @@ Full-stack разработчик на TypeScript из Алматы. Сильн�
 
 | Проект | О чём |
 |---|---|
-| [Табыс](https://github.com/t-kobes/TabysApp-Saas) | Собственный B2B-продукт для продавцов Kaspi и Wildberries: радары ниш и цен, маржа, SEO-карточки. Telegram Mini App и [бот](https://t.me/kaspi_calc_bot) |
+| [Табыс](https://github.com/t-kobes/TabysApp-Saas) | Собственный B2B-продукт для продавцов Kaspi и Wildberries: радары ниш и цен, маржа, SEO-карточки. Telegram Mini App и [бот](https://t.me/TabysApp_bot) |
 | [Snow School](https://github.com/t-kobes/snow-school) | **DC HACK 2026, топ-3 из 50.** Запись на уроки сноуборда с живым ски-пассом, AI-подбор урока, заявки в Supabase · [сайт](https://snow-school-almaty.vercel.app) |
 | [Kazakhstan Travel](https://github.com/t-kobes/almaty-travel) | DC HACK 2026. Редизайн сайта туров: RU/EN, схема маршрутов, конструктор поездки · [сайт](https://almaty-travel-redesign.vercel.app) |
 | [CareerVerse](https://github.com/t-kobes/CareerVerse) | CTO. Профориентация для школьников: разговор с ИИ вместо теста · [демо](https://careerverse-web-tau.vercel.app) |
